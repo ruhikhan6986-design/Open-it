@@ -1,0 +1,74 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Romantic Message</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #fff;
+        font-family: "Times New Roman", serif; /* Roman font */
+    }.container {
+    text-align: center;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+button:hover {
+    background-color: darkred;
+}
+
+.message-screen {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: red;
+    color: black;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    font-size: 24px;
+    font-family: "Times New Roman", serif;
+}
+
+</style>
+</head>
+<body><div class="container">
+    <button onclick="showMessage()">Tap Here ❤️</button>
+</div><div class="message-screen" id="messageScreen">
+    <div>
+        <p>🥺❤️ I don't have that much sabr so I did this... 💌</p>
+        <p>
+            "Mera message dekh rahe ho ya phir delete karo 😤💔<br><br>
+            You pretending like a Pradhan Mantri ya Ambani 😌✨<br><br>
+            Wah Shampii Wahh... 😂❤️<br><br>
+            Par sach bolu toh tumhari reply ka wait karte karte dil impatient ho gaya 🥹💖<br><br>
+            Jaldi reply karo na... miss you 😍💕"
+        </p>
+        <p>🌹💘</p>
+    </div>
+</div><script>
+    function showMessage() {
+        document.querySelector('.container').style.display = 'none';
+        document.getElementById('messageScreen').style.display = 'flex';
+    }
+</script></body>
+</html>
